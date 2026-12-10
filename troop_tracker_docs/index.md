@@ -86,7 +86,7 @@ There are a number of different types of transfers (note that they all end up go
    <details>
    <summary>See example</summary>
 
-   _Giving 1 carton each to Isadora_
+   <em>Giving 1 carton each to Isadora</em>
 
    <img src="./assets/intra_troop_transfer.png" />
 
@@ -98,7 +98,7 @@ There are a number of different types of transfers (note that they all end up go
    <details>
    <summary>For example</summary>
    
-   _Transferring 1 carton each from Troop 2264 to Troop 1234_
+   <em>Transferring 1 carton each from Troop 2264 to Troop 1234</em>
 
    <img src="./assets/inter_troop_transfer.png" />
    </details>
