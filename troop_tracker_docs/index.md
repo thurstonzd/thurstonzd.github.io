@@ -65,14 +65,45 @@ Orders are pretty much what you'd expect: An order of cookies. Orders consist of
  - What __inventory__ is associated with the order (see [inventories](#inventories) below)
  - Who added the order, and when it was added
 
+### Searching Orders
+
+The __Order Search__ page lets you search for orders using the following criteria:
+
+ - Order ID
+ - Order Year (Note that there's a 2-month lead from the calendar year. For example, orders placed in December 2026 belong to Order Year 2027)
+ - Scout
+ - Order Method and Status
+
+<details>
+<summary>See it in action!</summary>
+
+<img src="./assets/order_search.gif">
+
+</details>
+
 ### Digital Cookie Data Extracts
 
-_This feature is currently in development, and not yet available._
+You can download an order spreadsheet from Digital Cookie and import it into the troop tracker. Orders already entered will be updated (e.g. from "Awaiting Delivery" to "Order Complete"), and new orders will be added. 
 
-You can download an order spreadsheet from Digital Cookie and import it into the troop tracker. Orders already entered will be updated (e.g. from "Awaiting Delivery" to "Order Complete"), and new orders will be added. When ingesting an order spreadsheet, you can specify the following:
+![](./assets/order_import.png)
+
+The file must be an Excel spreadsheet (`.xlsx`).
+
+When ingesting an order spreadsheet, you can specify the following:
 
  - Scout: If the scout is not identified on the spreadsheet, the selected scout will be added to all ingested orders.
  - Inventory Option: You can specify whether to _not_ associate an inventory with an order, use the default, or select an inventory to associate with all added orders.
+
+When adding the file, you can either click "Choose Order File" or drag the file onto the web page.
+
+<details>
+<summary>See it in action!</summary>
+
+<img src="./assets/order_import.gif">
+
+</details>
+
+After you import the orders file, the added/updated orders will show at the bottom of the page: You can navigate to the order pages just as you can with the Order Search page.
 
 ## Cookie Transfers
 
